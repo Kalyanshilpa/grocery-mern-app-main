@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+* {
+  font-family: "Outfit", sans-serif;
+}
+
+@theme {
+  --color-primary: #4b0082;
+}
+body {
+  @apply bg-gradient-to-br from-pink-200 via-purple-200 to-blue-100 bg-fixed min-h-screen;
+}
